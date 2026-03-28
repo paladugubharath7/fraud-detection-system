@@ -1,4 +1,4 @@
-# Online Payment Fraud Detection
+# Fraud Detection system
 
 This project detects fraudulent online payment transactions using Machine Learning and provides a web interface built with Streamlit.
 
